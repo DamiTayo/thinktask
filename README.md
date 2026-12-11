@@ -85,7 +85,6 @@ src/
 supabase/migrations/            Versioned SQL: tables, constraints, grants, RLS
 scripts/security-test.mjs       Automated cross-account attack test
 tests/unit/                     Vitest unit tests
-brief/                          Original ATF brief (source of truth)
 PRODUCT_SPEC.md, IMPLEMENTATION_PLAN.md, TESTING_CHECKLIST.md, PROJECT_STATUS.md, CLAUDE.md
 ```
 
