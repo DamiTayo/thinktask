@@ -2,7 +2,7 @@
 
 **Team:** ThinkForge (ATF AI School) · **Developer:** Damilola Tayo
 **Last updated:** 10 December 2026
-**Current milestone:** M7 manual testing, then M8 GitHub + Vercel deployment
+**Current milestone:** M8 — Vercel deployment (paused 10 Dec, before first deploy)
 
 ## Approved decisions (10 Dec 2026)
 | # | Decision |
@@ -27,7 +27,7 @@
 | M5 Tasks + stats | WORKING LOCALLY | Add, complete, counts, progress verified |
 | M6 UI states, responsive, a11y | IMPLEMENTED, NOT TESTED IN BROWSER | |
 | M7 Testing + security review | PARTIAL | Unit tests, lint, typecheck, build, headers, redirects passed; live RLS attack test 20/20 PASSED on real Supabase (10 Dec); manual UI round 2 in progress |
-| M8 GitHub + Vercel | NOT STARTED | Damilola will create the GitHub repo and push |
+| M8 GitHub + Vercel | IN PROGRESS | GitHub: public repo github.com/DamiTayo/thinktask, first commit pushed to `main` 10 Dec (64 files, secret scan clean). Vercel: Hobby team "ThinkForge" created, GitHub connected, project import started; env vars entered but first deployment NOT yet confirmed |
 | M9 Docs + submission | README drafted | Live URL, repo URL, judge account pending |
 
 ## Exact versions
@@ -46,8 +46,12 @@ Everything that needs the real database: sign-up/login/logout, list and task ope
 - Supabase scheduled platform maintenance, Tue 15 Dec 2026, 14:15–15:15 UTC (3:15–4:15 PM Lagos). Affects only Dashboard, Management API and project create/resize/restore/upgrade in all regions; Supabase states existing projects keep running, so the live app's Auth and Data API are unaffected. Action: finish all Supabase dashboard configuration and the judges' account before 15 Dec; make no deployments or config changes during the window.
 - ESLint 10 peer warnings from the official template (harmless).
 
-## Next actions
-1. Damilola: open the `thinktask` folder in VS Code, run `npm install`.
-2. Create Supabase project; apply migration; turn off email confirmation; fill `.env.local`.
-3. `npm run dev` → test happy path; `npm run test:security` → record results.
-4. Create GitHub repository; first commit and push; then Vercel deployment.
+## Next actions (resume here)
+1. Vercel: open vercel.com → if a `thinktask` project exists, open it and check Deployments; otherwise Add New → Project → Import `thinktask` again. Confirm both env vars (`NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`), then Deploy.
+2. Supabase → Authentication → URL Configuration: set Site URL to the live Vercel URL.
+3. Vercel → Settings → Deployment Protection: make sure the production URL opens without a Vercel login (test in Incognito).
+4. Re-run key tests on the live URL (sign-up, lists, tasks, persistence, phone, `npm run test:security` still valid for the same database).
+5. Finish manual round 2 checks; record results in TESTING_CHECKLIST.md.
+6. Create the judges' account on the live site with sample lists (mixed done/open); share credentials privately.
+7. Add live URL + repo URL to README; commit and push.
+8. Deadline: all Supabase dashboard work done before Tue 15 Dec 14:15 UTC (3:15 PM Lagos) maintenance; judging starts 15 Dec.
