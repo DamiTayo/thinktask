@@ -2,7 +2,7 @@
 
 **Team:** ThinkForge (ATF AI School) · **Developer:** Damilola Tayo
 **Last updated:** 10 December 2026
-**Current milestone:** M8 — Vercel deployment (paused 10 Dec, before first deploy)
+**Current milestone:** M9 — submission preparation (all four mandatory deliverables exist)
 
 ## Approved decisions (10 Dec 2026)
 | # | Decision |
@@ -27,8 +27,8 @@
 | M5 Tasks + stats | WORKING LOCALLY | Add, complete, counts, progress verified |
 | M6 UI states, responsive, a11y | IMPLEMENTED, NOT TESTED IN BROWSER | |
 | M7 Testing + security review | PARTIAL | Unit tests, lint, typecheck, build, headers, redirects passed; live RLS attack test 20/20 PASSED on real Supabase (10 Dec); manual UI round 2 in progress |
-| M8 GitHub + Vercel | IN PROGRESS | GitHub: public repo github.com/DamiTayo/thinktask, first commit pushed to `main` 10 Dec (64 files, secret scan clean). Vercel: Hobby team "ThinkForge" created, GitHub connected, project import started; env vars entered but first deployment NOT yet confirmed |
-| M9 Docs + submission | README drafted | Live URL, repo URL, judge account pending |
+| M8 GitHub + Vercel | DEPLOYED 11 Dec 2026 | Repo https://github.com/DamiTayo/thinktask (public). Vercel project `thinktask` (team ThinkForge, Hobby), production https://thinktask.vercel.app tracks `main`; env vars set for Production + Preview; first build Ready (commit 4772831). Public access and signed-out redirect verified externally. Remaining: Supabase Site URL, live functional + phone tests |
+| M9 Docs + submission | IN PROGRESS | README has live + repo URLs; judges' account created and seeded 11 Dec (credentials private); remaining: optional demo video, final review, submit |
 
 ## Exact versions
 Next.js 16.5.1 · React 19.3.1 · TypeScript 5.9 · Tailwind CSS 4.3.3 · @supabase/ssr 0.12.7 · @supabase/supabase-js 2.120.0 · Zod 4.6.7 · lucide-react 1.89.0 · Vitest 5.1.2 · ESLint 10.
@@ -47,11 +47,11 @@ Everything that needs the real database: sign-up/login/logout, list and task ope
 - ESLint 10 peer warnings from the official template (harmless).
 
 ## Next actions (resume here)
-1. Vercel: open vercel.com → if a `thinktask` project exists, open it and check Deployments; otherwise Add New → Project → Import `thinktask` again. Confirm both env vars (`NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`), then Deploy.
-2. Supabase → Authentication → URL Configuration: set Site URL to the live Vercel URL.
-3. Vercel → Settings → Deployment Protection: make sure the production URL opens without a Vercel login (test in Incognito).
+1. ~~Vercel deploy~~ DONE 11 Dec — https://thinktask.vercel.app
+2. ~~Supabase Site URL~~ DONE 11 Dec — https://thinktask.vercel.app (localhost kept as redirect URL).
+3. ~~Deployment Protection check~~ DONE — production URL publicly reachable (external fetch, 11 Dec).
 4. Re-run key tests on the live URL (sign-up, lists, tasks, persistence, phone, `npm run test:security` still valid for the same database).
 5. Finish manual round 2 checks; record results in TESTING_CHECKLIST.md.
-6. Create the judges' account on the live site with sample lists (mixed done/open); share credentials privately.
+6. ~~Judges' account~~ DONE 11 Dec — judges.thinkforge@example.com; share password only via the official submission channel.
 7. Add live URL + repo URL to README; commit and push.
 8. Deadline: all Supabase dashboard work done before Tue 15 Dec 14:15 UTC (3:15 PM Lagos) maintenance; judging starts 15 Dec.

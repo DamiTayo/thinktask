@@ -8,9 +8,9 @@ Built by **Team ThinkForge** for the **ATF AI School Warm-Up Assessment** (brief
 
 | | |
 |---|---|
-| **Live app** | _To be added after deployment (Vercel HTTPS URL)_ |
-| **Repository** | _To be added (GitHub URL)_ |
-| **Judges' test account** | Provided privately with the submission (not stored in this repository) |
+| **Live app** | https://thinktask.vercel.app |
+| **Repository** | https://github.com/DamiTayo/thinktask |
+| **Judges' test account** | `judges.thinkforge@example.com` — password provided privately with the submission (not stored in this repository) |
 
 ---
 
